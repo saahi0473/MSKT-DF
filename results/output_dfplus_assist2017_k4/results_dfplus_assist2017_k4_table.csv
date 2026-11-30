@@ -1,0 +1,3 @@
+dataset,name,n,acc,auc,best_epoch
+assist2017,MSKT-DF+ R2 AKT optim,3,68.86 ± 1.02,72.23 ± 0.11,12.666666666666666
+assist2017,"MSKT-DF+ R2 dense, no window, AKT optim",3,69.48 ± 0.08,71.59 ± 0.06,6.666666666666667

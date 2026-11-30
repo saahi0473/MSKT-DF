@@ -1,0 +1,37 @@
+{
+ "label": "MSKT-DF",
+ "model": "mskt",
+ "dataset": "assist2009",
+ "seed": 42,
+ "chosen": {
+  "learning_rate": 0.001
+ },
+ "hp": {
+  "emb_size": 256,
+  "num_attn_heads": 8,
+  "n_enc_blocks": 3,
+  "n_dec_blocks": 2,
+  "dropout": 0.3,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "num_epochs": 30,
+  "sparse_factor": 5,
+  "decoder_window": 50,
+  "use_distil": 1,
+  "use_sparse_attn": 1,
+  "use_generative_decoder": 1,
+  "use_rasch": 1,
+  "use_forget": 1,
+  "use_gate": 1
+ },
+ "validauc": {
+  "{}": 0.8436720362806229,
+  "{\"learning_rate\": 0.001}": 0.8472127235618276,
+  "{\"learning_rate\": 0.00025}": 0.8364360154843509,
+  "{\"dropout\": 0.2}": 0.8411947931568646,
+  "{\"dropout\": 0.4}": 0.8451017538436588,
+  "{\"emb_size\": 128}": 0.8452507571062569,
+  "{\"decoder_window\": 20}": 0.8432540610997934,
+  "{\"decoder_window\": 100}": 0.8440801476799755
+ }
+}

@@ -1,0 +1,8 @@
+dataset,name,leak_free,n,row_acc,row_auc,q_acc,q_auc,best_epoch
+assist2009,MSKT-P1 (future questions in encoder),FALSE,3,75.94 ± 0.07,81.99 ± 0.15,71.01 ± 0.12,74.67 ± 0.08,26.33333333
+assist2009,MSKT-P2 (future questions in encoder+cross-attn),FALSE,1,76.05,81.89,71.06,74.47,27
+assist2017,"MSKT (leak-free, tuned)",TRUE,3,69.56 ± 0.04,72.25 ± 0.06,69.56 ± 0.04,72.25 ± 0.06,26.66666667
+assist2017,SAKT,TRUE,1,65.45,64.03,65.45,64.03,3
+assist2017,SAINT,TRUE,1,64.25,68.44,64.25,68.44,25
+assist2017,MSKT-P1 (future questions in encoder),FALSE,1,72.14,76.08,72.14,76.08,30
+assist2017,"MSKT (leak-free, paper Table-2 config)",TRUE,1,69.42,71.27,69.42,71.27,3

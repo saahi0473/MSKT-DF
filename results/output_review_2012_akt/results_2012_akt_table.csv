@@ -1,0 +1,3 @@
+dataset,name,n,acc,auc,best_epoch
+assist2012,AKT,3,75.69 ± 0.09,77.71 ± 0.05,11.666666666666666
+assist2012,simpleKT,3,75.13 ± 0.09,77.34 ± 0.02,9.0

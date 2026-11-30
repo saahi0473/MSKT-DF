@@ -1,0 +1,59 @@
+{
+ "threshold_code": [
+  "prelabels = [1 if p >= 0.5 else 0 for p in cpreds]",
+  "prelabels = [1 if p >= 0.5 else 0 for p in preds]",
+  "prelabels = [1 if p >= 0.5 else 0 for p in ps]"
+ ],
+ "splits": {
+  "train (folds 1-4)": {
+   "evaluated_rows": 218025,
+   "correct_rate": 0.6598,
+   "majority_acc": 0.6598,
+   "repeat_row_frac": 0.1623,
+   "copy_prev_answer_acc_on_repeat_rows": 1.0,
+   "leakfree_rows": 182636,
+   "leakfree_correct_rate": 0.6646,
+   "leakfree_majority_acc": 0.6646,
+   "rule_vs_is_repeat_agreement": 1.0
+  },
+  "valid (fold 0)": {
+   "evaluated_rows": 52825,
+   "correct_rate": 0.6499,
+   "majority_acc": 0.6499,
+   "repeat_row_frac": 0.1824,
+   "copy_prev_answer_acc_on_repeat_rows": 1.0,
+   "leakfree_rows": 43188,
+   "leakfree_correct_rate": 0.6627,
+   "leakfree_majority_acc": 0.6627,
+   "rule_vs_is_repeat_agreement": 0.9999
+  },
+  "test": {
+   "evaluated_rows": 61904,
+   "correct_rate": 0.6394,
+   "majority_acc": 0.6394,
+   "repeat_row_frac": 0.1557,
+   "copy_prev_answer_acc_on_repeat_rows": 1.0,
+   "leakfree_rows": 52267,
+   "leakfree_correct_rate": 0.6397,
+   "leakfree_majority_acc": 0.6397,
+   "rule_vs_is_repeat_agreement": 1.0
+  }
+ },
+ "students": {
+  "train_valid": 3082,
+  "test": 770,
+  "overlap_test_trainvalid": 0,
+  "valid_fold0": 617,
+  "overlap_fold0_otherfolds": 0
+ },
+ "sequences": {
+  "sequences": 4661,
+  "students_with_multiple_chunks": 396,
+  "maxlen": 200
+ },
+ "dedup": {
+  "rows": 346860,
+  "unique_order_id": 346860,
+  "multi_skill_attempts": 47037
+ }
+}

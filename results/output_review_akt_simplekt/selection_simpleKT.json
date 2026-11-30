@@ -1,0 +1,23 @@
+{
+ "label": "simpleKT",
+ "model": "simplekt",
+ "dataset": "assist2009",
+ "seed": 42,
+ "chosen": {},
+ "hp": {
+  "d_model": 256,
+  "d_ff": 256,
+  "num_attn_heads": 4,
+  "n_blocks": 2,
+  "dropout": 0.1,
+  "learning_rate": 0.0001,
+  "num_epochs": 50,
+  "batch_size": 64
+ },
+ "validauc": {
+  "{}": 0.8470274496801307,
+  "{\"dropout\": 0.2}": 0.8464628737911726,
+  "{\"learning_rate\": 0.0005}": 0.8435322014682674,
+  "{\"learning_rate\": 0.001}": 0.8399852577808808
+ }
+}

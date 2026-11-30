@@ -1,0 +1,29 @@
+dataset,name,n,acc,auc,best_epoch,auc_gain_vs_MSKT
+assist2009,"MSKT (ours, original)",earlier,70.93,74.36,,
+assist2009,SAKT,earlier,69.88,71.26,,
+assist2009,SAINT,earlier,68.98,69.28,,
+assist2009,MSKT-DF (full),3,72.69 ± 0.19,76.79 ± 0.22,20.0,2.43
+assist2009,MSKT-DF - difficulty,1,70.50,74.48,26.0,0.12
+assist2009,MSKT-DF - forgetting,1,72.59,76.87,20.0,2.51
+assist2009,MSKT-DF - gate,1,72.92,77.26,23.0,2.9
+assist2012,"MSKT (ours, original)",earlier,74.59,75.83,,
+assist2012,SAKT (1 seed),earlier,71.92,69.67,,
+assist2012,SAINT (1 seed),earlier,71.34,66.89,,
+assist2012,MSKT-DF (full),3,75.16 ± 0.01,77.08 ± 0.05,9.666666666666666,1.25
+assist2012,MSKT-DF - difficulty,1,74.61,76.26,20.0,0.43
+assist2012,MSKT-DF - forgetting,1,74.93,76.77,9.0,0.94
+assist2012,MSKT-DF - gate,1,75.10,76.88,10.0,1.05
+assist2015,"MSKT (ours, original)",earlier,74.58,70.67,,
+assist2015,SAKT,earlier,74.07,69.17,,
+assist2015,SAINT,earlier,73.77,67.00,,
+assist2015,MSKT-DF (full),3,74.85 ± 0.07,71.86 ± 0.08,6.666666666666667,1.19
+assist2015,MSKT-DF - difficulty,1,74.46,70.71,7.0,0.04
+assist2015,MSKT-DF - forgetting,1,74.70,71.72,7.0,1.05
+assist2015,MSKT-DF - gate,1,74.62,71.71,13.0,1.04
+assist2017,"MSKT (ours, original)",earlier,69.56,72.25,,
+assist2017,SAKT (1 seed),earlier,65.45,64.03,,
+assist2017,SAINT (1 seed),earlier,64.25,68.44,,
+assist2017,MSKT-DF (full),3,69.34 ± 0.24,71.86 ± 0.03,19.0,-0.39
+assist2017,MSKT-DF - difficulty,1,69.49,72.59,27.0,0.34
+assist2017,MSKT-DF - forgetting,1,69.35,71.52,16.0,-0.73
+assist2017,MSKT-DF - gate,1,69.78,72.10,24.0,-0.15

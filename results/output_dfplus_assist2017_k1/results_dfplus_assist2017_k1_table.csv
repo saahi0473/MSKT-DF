@@ -1,0 +1,3 @@
+dataset,name,n,acc,auc,best_epoch
+assist2017,MSKT-DF+ (retriever+MLP),3,69.48 ± 0.29,72.06 ± 0.16,13.333333333333334
+assist2017,MSKT-DF+ (retriever+MLP) - difficulty,3,69.20 ± 0.29,73.00 ± 0.14,19.0

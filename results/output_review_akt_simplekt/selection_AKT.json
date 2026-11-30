@@ -1,0 +1,25 @@
+{
+ "label": "AKT",
+ "model": "akt",
+ "dataset": "assist2009",
+ "seed": 42,
+ "chosen": {
+  "learning_rate": 0.0005
+ },
+ "hp": {
+  "d_model": 256,
+  "d_ff": 512,
+  "num_attn_heads": 8,
+  "n_blocks": 4,
+  "dropout": 0.2,
+  "learning_rate": 0.0005,
+  "num_epochs": 50,
+  "batch_size": 64
+ },
+ "validauc": {
+  "{}": 0.847359413253455,
+  "{\"dropout\": 0.1}": 0.8446872277577413,
+  "{\"learning_rate\": 0.0005}": 0.85317421716696,
+  "{\"dropout\": 0.1, \"n_blocks\": 2}": 0.8459283995237011
+ }
+}

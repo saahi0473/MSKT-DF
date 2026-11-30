@@ -1,0 +1,20 @@
+﻿dataset,model,seeds,our_accuracy,our_auc,paper_accuracy,paper_auc,leak_free,source_file
+ASSIST2009,Majority baseline (always correct),-,63.97,50,,,yes,output_audit/audit.json
+ASSIST2009,SAKT,3,69.88 ± 0.17,71.26 ± 0.24,70.25,72.15,yes,"tune run, question-level re-evaluation"
+ASSIST2009,SAINT,3,68.98 ± 0.66,69.28 ± 0.30,70.14,71.59,yes,"tune run, question-level re-evaluation"
+ASSIST2009,MSKT (ours),3,71.29 ± 0.10,74.48 ± 0.32,89.63,94.54,yes,output_audit/continue_results.csv (val-tuned threshold 0.445)
+ASSIST2009,MSKT-P1 (sees future questions),3,71.01 ± 0.12,74.67 ± 0.08,,,NO,output_repro/repro_table.csv (q-level)
+ASSIST2012,Majority baseline (always correct),-,69.53,50,,,yes,output_2012/audit_2012.json
+ASSIST2012,SAKT,1,71.92,69.67,73.72,74.65,yes,output_2012/results_2012_table.csv
+ASSIST2012,SAINT,1,71.34,66.89,70.46,69.97,yes,output_2012/results_2012_table.csv
+ASSIST2012,MSKT (ours),3,74.59 ± 0.03,75.83 ± 0.05,81.3,88.53,yes,output_2012/results_2012_table.csv
+ASSIST2015,Majority baseline (always correct),-,73.05,50,,,yes,output_2015/audit_2015.json
+ASSIST2015,SAKT,3,74.07 ± 0.03,69.17 ± 0.00,74.31,71.39,yes,output_2015/results_2015_table.csv
+ASSIST2015,SAINT,3,73.77 ± 0.23,67.00 ± 1.71,72.09,68.86,yes,output_2015/results_2015_table.csv
+ASSIST2015,MSKT (ours),3,74.58 ± 0.01,70.67 ± 0.03,96.43,95.59,yes,output_2015/results_2015_table.csv
+ASSIST2015,MSKT-P1 (sees future questions),1,77.41,83.19,,,NO,output_2015/results_2015_table.csv
+ASSIST2017,Majority baseline (always wrong),-,62.87,50,,,yes,run 5 audit
+ASSIST2017,SAKT,1,65.45,64.03,68.88,70.37,yes,output_repro/repro_table_with_paper.csv
+ASSIST2017,SAINT,1,64.25,68.44,64.38,67.85,yes,output_repro/repro_table_with_paper.csv
+ASSIST2017,MSKT (ours),3,69.56 ± 0.04,72.25 ± 0.06,74.54,73.16,yes,output_repro/repro_table_with_paper.csv
+ASSIST2017,MSKT-P1 (sees future questions),1,72.14,76.08,,,NO,output_repro/repro_table_with_paper.csv

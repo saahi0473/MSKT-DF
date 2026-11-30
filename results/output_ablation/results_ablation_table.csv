@@ -1,0 +1,17 @@
+dataset,name,n,acc,auc,best_epoch
+assist2009,MSKT-DF (full),3,72.69 ± 0.19,76.79 ± 0.22,20.0
+assist2009,MSKT-DF - difficulty,3,70.55 ± 0.08,74.40 ± 0.07,26.0
+assist2009,MSKT-DF - forgetting,3,72.47 ± 0.10,76.72 ± 0.22,22.0
+assist2009,MSKT-DF - gate,3,72.94 ± 0.06,77.14 ± 0.10,22.666666666666668
+assist2012,MSKT-DF (full),3,75.16 ± 0.01,77.08 ± 0.05,9.666666666666666
+assist2012,MSKT-DF - difficulty,3,74.68 ± 0.07,76.20 ± 0.07,17.333333333333332
+assist2012,MSKT-DF - forgetting,3,74.93 ± 0.01,76.79 ± 0.02,8.666666666666666
+assist2012,MSKT-DF - gate,3,75.13 ± 0.03,76.94 ± 0.05,10.0
+assist2015,MSKT-DF (full),3,74.85 ± 0.07,71.86 ± 0.08,6.666666666666667
+assist2015,MSKT-DF - difficulty,3,74.52 ± 0.09,70.83 ± 0.12,8.333333333333334
+assist2015,MSKT-DF - forgetting,3,74.74 ± 0.03,71.78 ± 0.05,7.0
+assist2015,MSKT-DF - gate,3,74.70 ± 0.07,71.77 ± 0.07,12.666666666666666
+assist2017,MSKT-DF (full),3,69.34 ± 0.24,71.86 ± 0.03,19.0
+assist2017,MSKT-DF - difficulty,3,69.37 ± 0.11,72.64 ± 0.05,25.666666666666668
+assist2017,MSKT-DF - forgetting,3,69.33 ± 0.06,71.53 ± 0.01,16.333333333333332
+assist2017,MSKT-DF - gate,3,69.72 ± 0.08,72.14 ± 0.06,26.0

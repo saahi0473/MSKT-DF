@@ -1,0 +1,5 @@
+dataset,name,n,acc,auc,best_epoch
+assist2012,MSKT-DF (full),3,74.92 ± 0.08,77.02 ± 0.07,5.666666666666667
+assist2012,MSKT,1,74.63,75.83,16.0
+assist2012,SAKT,1,71.92,69.67,11.0
+assist2012,SAINT,1,71.37,67.16,3.0

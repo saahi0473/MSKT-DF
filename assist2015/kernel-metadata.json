@@ -1,0 +1,16 @@
+{
+ "id": "deepika0473/mskt-assist2015",
+ "title": "mskt-assist2015",
+ "code_file": "mskt-assist2015.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaP100",
+ "dataset_sources": [
+  "deepika0473/assist2015-full"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

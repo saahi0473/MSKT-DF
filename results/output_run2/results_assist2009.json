@@ -1,0 +1,42 @@
+{
+ "SAKT": {
+  "model": "SAKT",
+  "test_auc": 0.7232422320351849,
+  "test_acc": 0.7033794262083226,
+  "window_auc": 0.7241403991766324,
+  "window_acc": 0.7024177949709864,
+  "ckpt": "saved_model/assist2009_sakt_qid_saved_model_42_0_0.1_256_0.001_8_2_0_0"
+ },
+ "SAINT": {
+  "model": "SAINT",
+  "test_auc": 0.7594369860239962,
+  "test_acc": 0.7289512794003619,
+  "window_auc": 0.7577967219056725,
+  "window_acc": 0.7269987105093488,
+  "ckpt": "saved_model/assist2009_saint_qid_saved_model_42_0_0.1_256_0.001_8_4_0_0"
+ },
+ "MSKT": {
+  "model": "MSKT",
+  "test_auc": 0.8028574811677791,
+  "test_acc": 0.746736882915482,
+  "window_auc": 0.8016144456152788,
+  "window_acc": 0.7469535783365571,
+  "ckpt": "saved_model/assist2009_mskt_qid_saved_model_42_0_0.1_512_0.001_8_3_2_5_20_1_1_1_64_20_0_0"
+ },
+ "MSKT-GD": {
+  "model": "MSKT-GD",
+  "test_auc": 0.8086352302769033,
+  "test_acc": 0.7552016024812613,
+  "window_auc": 0.8090376875847649,
+  "window_acc": 0.755705996131528,
+  "ckpt": "saved_model/assist2009_mskt_qid_saved_model_42_0_0.1_512_0.001_8_3_2_5_20_1_0_1_64_20_0_0"
+ },
+ "MSKT-GD-SA": {
+  "model": "MSKT-GD-SA",
+  "test_auc": 0.7957862490110721,
+  "test_acc": 0.7416806668389765,
+  "window_auc": 0.7967162464585933,
+  "window_acc": 0.742150225660864,
+  "ckpt": "saved_model/assist2009_mskt_qid_saved_model_42_0_0.1_512_0.001_8_3_2_5_20_0_0_1_64_20_0_0"
+ }
+}

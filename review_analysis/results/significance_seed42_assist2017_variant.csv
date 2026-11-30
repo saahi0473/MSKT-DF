@@ -1,0 +1,7 @@
+dataset,comparison,seed,n_students,n_positions,students_better,mean_student_auc_diff,median_student_auc_diff,wilcoxon_p,overall_auc_diff,boot_ci95,boot_p,wilcoxon_p_holm,boot_p_holm
+assist2017,MSKT-DF - difficulty vs AKT,42,341,177767,95,-2.42,-1.76,1.4522418410022869e-22,-3.46,"[-4.04, -2.93]",0.001,2.9044836820045738e-22,0.006
+assist2017,MSKT-DF - difficulty vs MSKT,42,341,177767,259,1.39,1.24,1.3673777177822839e-25,1.14,"[0.95, 1.32]",0.001,5.4695108711291355e-25,0.006
+assist2017,MSKT-DF - difficulty vs MSKT-DF (full),42,341,177767,245,1.19,1.04,4.115233355690082e-22,0.99,"[0.81, 1.22]",0.001,4.115233355690082e-22,0.006
+assist2017,MSKT-DF - difficulty vs SAINT,42,341,177767,327,4.97,4.7,4.227220208142483e-55,4.45,"[4.20, 4.71]",0.001,2.1136101040712417e-54,0.006
+assist2017,MSKT-DF - difficulty vs SAKT,42,341,177767,338,13.1,12.92,2.036480458870134e-57,9.26,"[8.82, 9.72]",0.001,1.2218882753220803e-56,0.006
+assist2017,MSKT-DF - difficulty vs simpleKT,42,341,177767,88,-1.85,-1.67,1.048556102605163e-24,-2.48,"[-2.88, -2.09]",0.001,3.1456683078154888e-24,0.006

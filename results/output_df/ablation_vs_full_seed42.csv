@@ -1,0 +1,17 @@
+﻿dataset,variant,acc,auc,auc_change_vs_full
+assist2009,"MSKT-DF (full), seed 42",72.89,77.04,0.0
+assist2009,without difficulty,70.5,74.48,-2.56
+assist2009,without forgetting,72.59,76.87,-0.17
+assist2009,without gate,72.92,77.26,0.22
+assist2012,"MSKT-DF (full), seed 42",75.15,77.04,0.0
+assist2012,without difficulty,74.61,76.26,-0.78
+assist2012,without forgetting,74.93,76.77,-0.26
+assist2012,without gate,75.1,76.88,-0.16
+assist2015,"MSKT-DF (full), seed 42",74.84,71.79,0.0
+assist2015,without difficulty,74.46,70.71,-1.08
+assist2015,without forgetting,74.7,71.72,-0.07
+assist2015,without gate,74.62,71.71,-0.08
+assist2017,"MSKT-DF (full), seed 42",69.07,71.89,0.0
+assist2017,without difficulty,69.49,72.59,0.7
+assist2017,without forgetting,69.35,71.52,-0.37
+assist2017,without gate,69.78,72.1,0.22

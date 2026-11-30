@@ -1,0 +1,20 @@
+dataset,name,n,acc,auc,best_epoch
+assist2009,MSKT-DF (full),3,72.69 ± 0.19,76.79 ± 0.22,20.0
+assist2009,MSKT-DF - difficulty,1,70.50,74.48,26.0
+assist2009,MSKT-DF - forgetting,1,72.59,76.87,20.0
+assist2009,MSKT-DF - gate,1,72.92,77.26,23.0
+assist2012,MSKT-DF (full),3,75.16 ± 0.01,77.08 ± 0.05,9.666666666666666
+assist2012,MSKT-DF - difficulty,1,74.61,76.26,20.0
+assist2012,MSKT-DF - forgetting,1,74.93,76.77,9.0
+assist2012,MSKT-DF - gate,1,75.10,76.88,10.0
+assist2015,MSKT-DF (full),3,74.85 ± 0.07,71.86 ± 0.08,6.666666666666667
+assist2015,MSKT-DF - difficulty,1,74.46,70.71,7.0
+assist2015,MSKT-DF - forgetting,1,74.70,71.72,7.0
+assist2015,MSKT-DF - gate,1,74.62,71.71,13.0
+assist2017,MSKT-DF (full),3,69.34 ± 0.24,71.86 ± 0.03,19.0
+assist2017,"MSKT-DF (full, L2 0.0001)",1,68.58,70.12,29.0
+assist2017,"MSKT-DF (full, L2 1e-05)",1,69.28,71.52,16.0
+assist2017,"MSKT-DF (full, L2 1e-06)",1,69.21,71.89,19.0
+assist2017,MSKT-DF - difficulty,1,69.49,72.59,27.0
+assist2017,MSKT-DF - forgetting,1,69.35,71.52,16.0
+assist2017,MSKT-DF - gate,1,69.78,72.10,24.0

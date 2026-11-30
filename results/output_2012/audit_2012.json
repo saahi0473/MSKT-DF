@@ -1,0 +1,9 @@
+{
+ "train_valid_students": 21988,
+ "test_students": 5497,
+ "overlap": 0,
+ "test_interactions": 542807,
+ "test_correct_rate": 0.6953281737339423,
+ "majority_acc": 0.6953281737339423,
+ "repeated_concept_rows": 0
+}

@@ -1,0 +1,19 @@
+{
+ "id": "deepika0473/mskt-dfplus-assist2017-k1",
+ "title": "mskt-dfplus-assist2017-k1",
+ "code_file": "mskt-dfplus-assist2017-k1.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "deepika0473/assist2015-full",
+  "deepika0473/assist2009-skill-builder-dataset",
+  "deepika0473/assist2017-full",
+  "nicolaswattiez/skillbuilder-data-2009-2010"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

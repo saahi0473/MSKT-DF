@@ -1,0 +1,5 @@
+dataset,test_sequences,scored_positions_with_padding,real_answers,padding_share,real_correct_rate,acc_if_padding_perfect_and_real_majority
+assist2015,3866,769334,134592,0.8251,0.7305,0.9529
+assist2009,904,179896,61904,0.6559,0.6384,0.8756
+assist2017,1050,208950,177767,0.1492,0.3713,0.4652
+assist2012,6720,1337280,536087,0.5991,0.6953,0.8779

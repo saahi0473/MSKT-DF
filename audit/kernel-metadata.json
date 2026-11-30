@@ -1,0 +1,16 @@
+{
+ "id": "deepika0473/mskt-assist2009-audit",
+ "title": "mskt-assist2009-audit",
+ "code_file": "mskt-assist2009-audit.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "deepika0473/assist2009-skill-builder-dataset"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

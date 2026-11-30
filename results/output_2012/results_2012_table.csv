@@ -1,0 +1,4 @@
+dataset,name,leak_free,n,row_acc,row_auc,q_acc,q_auc,best_epoch,paper_acc,paper_auc
+assist2012,"MSKT (leak-free, tuned)",True,3,74.59 ± 0.03,75.83 ± 0.05,74.59 ± 0.03,75.83 ± 0.05,18.0,81.3,88.53
+assist2012,SAKT,True,1,71.92,69.67,71.92,69.67,11.0,73.72,74.65
+assist2012,SAINT,True,1,71.34,66.89,71.34,66.89,3.0,70.46,69.97

@@ -1,0 +1,13 @@
+dataset,run,acc_padding_EXCLUDED,auc_padding_EXCLUDED,acc_padding_SCORED,auc_padding_SCORED,paper_acc,paper_auc,padding_share_of_scored_test_positions,best_epoch,minutes
+assist2015,MSKT trained+scored with padding,74.31,70.07,95.5,98.4,96.43,95.59,0.8251,6,23.7
+assist2015,SAKT trained+scored with padding,73.89,68.7,95.41,98.32,74.31,71.39,0.8251,3,7.8
+assist2015,SAINT trained+scored with padding,74.14,69.06,95.47,98.34,72.09,68.86,0.8251,6,29.6
+assist2009,MSKT trained+scored with padding,70.82,73.68,91.64,97.03,89.63,94.54,0.6559,19,31.2
+assist2009,SAKT trained+scored with padding,69.91,71.28,89.71,95.49,70.25,72.15,0.6559,7,20.6
+assist2009,SAINT trained+scored with padding,69.1,69.01,90.45,96.14,70.14,71.59,0.6559,14,31.1
+assist2017,MSKT trained+scored with padding,69.56,72.26,74.1,78.31,74.54,73.16,0.1492,30,21.1
+assist2017,SAKT trained+scored with padding,65.56,63.81,70.7,71.69,68.88,70.37,0.1492,3,6.2
+assist2017,SAINT trained+scored with padding,67.63,68.53,72.46,75.4,64.38,67.85,0.1492,19,24.9
+assist2012,MSKT trained+scored with padding,74.4,75.44,89.74,95.85,81.3,88.53,0.5991,11,70.4
+assist2012,SAKT trained+scored with padding,71.53,69.39,88.59,94.83,73.72,74.65,0.5991,4,29.1
+assist2012,SAINT trained+scored with padding,72.43,70.2,88.95,94.96,70.46,69.97,0.5991,6,74.5
